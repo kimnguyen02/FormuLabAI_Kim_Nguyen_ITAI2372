@@ -74,4 +74,5 @@ FormuLab-AI/
 │
 └── data/
     └── ingredients.csv
+    └── starch_experiment_plan.csv
 ```
