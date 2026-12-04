@@ -80,4 +80,5 @@ FormuLab-AI/
     └── Experiment Planner.png
     └── Formulation Calculator.png
     └── Troubleshooting.png
+└── FormuLab AI.pptx
 ```
