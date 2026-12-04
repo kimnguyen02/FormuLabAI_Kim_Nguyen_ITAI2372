@@ -21,3 +21,57 @@ For example, a user could ask:
 - What ingredients might help improve moisture retention in baked products?
   
 The application would generate explanations and potential recommendations based on food science principles.
+
+## Features
+
+### 1. AI Formulation Assistant
+- Answers food formulation and ingredient-related questions.
+- Uses Gemini AI to interpret user questions.
+- Connects AI responses with structured food science knowledge.
+- Supports formulation calculations and experiment planning through tool integration.
+
+### 2. Formulation Calculator
+- Calculates ingredient quantities based on formulation percentages.
+- Supports different batch sizes.
+- Checks formulation percentages and total composition.
+- Displays ingredient quantities in grams.
+
+### 3. Experiment Planner
+- Generates low, baseline, and high formulation trials.
+- Adjusts a balancing ingredient to maintain 100% total composition.
+- Calculates ingredient quantities for each trial.
+- Supports preliminary formulation screening.
+
+### 4. Food Troubleshooting
+- Identifies potential formulation problems.
+- Provides possible causes and suggested investigations.
+- Covers issues such as:
+  - Oil-water separation
+  - Excessive thickness
+  - Syneresis
+  - Weak gel structure
+  - Poor moisture retention
+
+## Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Python | Main programming language |
+| Google Colab | Development and testing environment |
+| Gradio | Interactive user interface |
+| Google Gemini API | Generative AI and tool integration |
+| Pandas | Ingredient database and formulation tables |
+| NumPy | Numerical operations |
+| Google GenAI SDK | Gemini API integration |
+
+## Project Structure
+
+```text
+FormuLab-AI/
+│
+├── requirements.txt
+├── README.md
+│
+└── data/
+    └── ingredients.csv
+```
