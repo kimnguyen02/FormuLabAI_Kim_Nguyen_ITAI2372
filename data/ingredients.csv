@@ -1,0 +1,16 @@
+ingredient_id,ingredient,functional_group,primary_function,applications,considerations
+ING001,Native starch,Starch,Thickening and texture development,"Sauces, soups, bakery, desserts","Thickening depends on starch type, concentration, heating, and available water."
+ING002,Modified starch,Starch,Thickening and stability,"Sauces, frozen foods, dressings","Different modifications provide different resistance to heat, acid, shear, or freezing."
+ING003,Xanthan gum,Hydrocolloid,Thickening and suspension stabilization,"Sauces, dressings, beverages",Can increase viscosity at relatively low concentrations; dispersion and hydration matter.
+ING004,Guar gum,Hydrocolloid,Thickening and water binding,"Dairy, sauces, bakery",Hydration conditions and interactions with other hydrocolloids affect performance.
+ING005,Lecithin,Emulsifier,Emulsion formation and stabilization,"Chocolate, bakery, dressings","Performance depends on oil type, water phase, processing, and emulsifier concentration."
+ING006,Mono- and diglycerides,Emulsifier,Emulsification and texture modification,"Bakery, dairy, frozen desserts",Function depends on the specific product grade and formulation.
+ING007,Glycerol,Humectant and plasticizer,Moisture retention and flexibility,"Bakery, confectionery, edible films","Can affect water activity, texture, flexibility, and sweetness."
+ING008,Pectin,Hydrocolloid,Gelling and stabilization,"Jams, fruit preparations, dairy","Gel formation depends on pectin type, pH, soluble solids, and calcium where applicable."
+ING009,Citric acid,Acidulant,Acidity and pH adjustment,"Beverages, sauces, confectionery",The required amount depends on buffering capacity and target pH.
+ING010,Sucrose,Sweetener,Sweetness and bulk,"Bakery, beverages, confectionery","Also affects browning, water activity, texture, and crystallization."
+ING011,Vegetable oil,Lipid,Fat source and mouthfeel,"Dressings, sauces, bakery, snacks","Oil type affects flavor, oxidation stability, melting behavior, and emulsion properties."
+ING012,Whey protein concentrate,Protein,Protein enrichment and functional structure,"Dairy, beverages, bakery",Solubility and heat-related behavior depend on protein composition and processing conditions.
+ING013,Sodium chloride,Salt,Flavor enhancement and functional modification,"Sauces, snacks, bakery","Can influence flavor, protein interactions, and water activity."
+ING014,Baking powder,Leavening agent,Gas production and volume development,"Cakes, muffins, biscuits","Leavening behavior depends on acid-base composition, moisture, and heating."
+ING015,Skim milk powder,Dairy ingredient,Milk solids and protein contribution,"Dairy, bakery, beverages","Can affect flavor, solids content, browning, and water absorption."

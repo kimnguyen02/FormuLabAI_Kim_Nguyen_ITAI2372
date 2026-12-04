@@ -1,0 +1,4 @@
+Trial,Total (%),Water (%),Water (g),Vegetable oil (%),Vegetable oil (g),Sugar (%),Sugar (g),Vinegar (%),Vinegar (g),Modified starch (%),Modified starch (g),Salt (%),Salt (g),Xanthan gum (%),Xanthan gum (g),Other ingredients (%),Other ingredients (g)
+Low,100.0,60.5,605.0,20,200.0,8,80.0,7,70.0,2.5,25.0,1,10.0,0.5,5.0,0.5,5.0
+Baseline,100.0,60.0,600.0,20,200.0,8,80.0,7,70.0,3.0,30.0,1,10.0,0.5,5.0,0.5,5.0
+High,100.0,59.5,595.0,20,200.0,8,80.0,7,70.0,3.5,35.0,1,10.0,0.5,5.0,0.5,5.0
