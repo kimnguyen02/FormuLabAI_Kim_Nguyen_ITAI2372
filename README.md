@@ -75,4 +75,9 @@ FormuLab-AI/
 └── data/
     └── ingredients.csv
     └── starch_experiment_plan.csv
+└── results/
+    └── AI Assistant.png
+    └── Experiment Planner.png
+    └── Formulation Calculator.png
+    └── Troubleshooting.png
 ```
